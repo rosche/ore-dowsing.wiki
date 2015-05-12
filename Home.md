@@ -22,7 +22,8 @@ There are 4 different Dowsing Rods:
 - Diamond Dowsing Rod
     - made with 5 diamonds, 1 emerald
     - ![Diamond Dowsing Rod recipe](https://raw.githubusercontent.com/rosche/ore-dowsing/master/image/recipe-diamond-dowsing-rod.png)
-    - finds any ore
+    - shift-right-click on a block to find that type of block
+    - shift-right-click on air to find any ore
     - searches 17x17 cube
     - 1000 uses
     - plans are for this to be upgradable
