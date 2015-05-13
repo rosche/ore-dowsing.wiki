@@ -26,4 +26,5 @@ There are 4 different Dowsing Rods:
     - shift-right-click on air to find any ore
     - searches 17x17 cube
     - 1000 uses
+    - repair damage by recharging with RF
     - plans are for this to be upgradable
