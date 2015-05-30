@@ -31,6 +31,6 @@ There are 4 different Dowsing Rods:
     - shift-right-click on a block to find that type of block
     - shift-right-click on air to find any ore
     - searches 17x17 cube
+    - expand range by combining with 4 more diamonds in a crafting grid
     - 1000 uses
     - repair damage by recharging with RF
-    - plans are for this to be upgradable
