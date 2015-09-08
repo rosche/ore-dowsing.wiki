@@ -3,7 +3,7 @@ Ore Dowsing is a Minecraft mod which adds items called Dowsing Rods which help f
 # [Download](https://github.com/rosche/ore-dowsing/releases/latest)
 # [[Screen Shots]]
 # [Changelog](https://github.com/rosche/ore-dowsing/blob/master/Changelog.md)
-# [Plans](https://github.com/rosche/ore-dowsing/blob/master/todo.md)
+# [Plans](https://github.com/rosche/ore-dowsing/blob/master/Todo.md)
 # Recipes
 
 There are 4 different Dowsing Rods:
