@@ -1,6 +1,6 @@
 Ore Dowsing is a Minecraft mod which adds items called Dowsing Rods which help find ores and other blocks.
 
-# [Download](https://github.com/rosche/ore-dowsing/releases/latest)
+# [Download](http://minecraft.curseforge.com/mc-mods/232695-ore-dowsing/files/latest)
 # [[Screen Shots]]
 # [Changelog](https://github.com/rosche/ore-dowsing/blob/master/Changelog.md)
 # [Plans](https://github.com/rosche/ore-dowsing/blob/master/Todo.md)
