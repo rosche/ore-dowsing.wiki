@@ -1,4 +1,6 @@
-Ore Dowsing is a Minecraft mod which adds items called Dowsing Rods which help find ores and other blocks.
+The Ore Dowsing mod provides items called Dowsing Rods which can help find ores and other blocks. When you right-click with a Dowsing Rod it highlights ores which it finds in a cube around you (sized from 9x9x9 to 17x17x17 depending on the tier). Which ores it highlights is also dependent on the tier.
+
+The highest-tier rod (diamond) can also be set to target a specific ore of your choice, or even non-ores. This can be used for various cheaty and non-cheaty tasks, such as finding chests in a mine or stronghold, or highlighting a pipe system in your base.
 
 # [Download](http://minecraft.curseforge.com/mc-mods/232695-ore-dowsing/files/latest)
 # [[Screen Shots]]
